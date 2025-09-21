@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="png" href="favicon.png">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@3/dist/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/style.css">
+    <script defer src="src/main.js"></script>
+    <title>Concerts - IMEC</title>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header-inner">
+            <div class="header-nav">
+                <a href="index.html">
+                    <img src="logo.svg" loading="lazy" alt="logo image">
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="lessons.html">Lessons</a></li>
+                        <li><a href="teachers.html">Teacher</a></li>
+                        <li><a href="concerts.html">Concerts</a></li>
+                        <li><a href="bands.html">Bands</a></li>
+                        <li><a href="contacts.html">Contacts</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-lang">
+                <button type="button" class="header-btn">
+                    <span class="current-lang">EN</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="language-dropdown">
+                    <a href="#" class="lang-option" data-lang="en">English</a>
+                    <a href="#" class="lang-option" data-lang="ru">Русский</a>
+                    <a href="#" class="lang-option" data-lang="az">Azərbaycanca</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-mobile">
+            <div class="header-mobile-logo">
+                <a href="index.html">
+                    <img src="logo.svg" loading="lazy" alt="logo image">
+                </a>
+                <div class="header-mobile-burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <div class="header-mobile-inner">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="lessons.html">Lessons</a></li>
+                        <li><a href="teachers.html">Teacher</a></li>
+                        <li><a href="concerts.html">Concerts</a></li>
+                        <li><a href="bands.html">Bands</a></li>
+                        <li><a href="contacts.html">Contacts</a></li>
+                    </ul>
+                </nav>
+                <div class="header-mobile-lang">
+                    <button type="button">
+                        <span>EN</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="language-mobile-dropdown">
+                        <a href="#">Eng</a>
+                        <a href="#">Ru</a>
+                        <a href="#">Az</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<main class="main">
+    <section class="hero">
+        <div class="container">
+            <div class="hero-inner">
+                <h1 class="main-title">Upcoming Concerts</h1>
+                <p class="main-subtitle">
+                    Performances by our students and teachers
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="our-concerts">
+        <div class="container">
+            <div class="our-concerts-cards">
+                <div class="our-concerts-card">
+                    <div class="our-concerts-card-top">
+                        <img src="/src/assets/concert1.jpg" loading="lazy" alt="our concerts">
+                    </div>
+                    <div class="our-concerts-card-bottom">
+                        <h3>Spring Piano Evening</h3>
+                        <p>Students of Leyla Gerayzade</p>
+                        <div class="our-lessons-card-info">
+                            <div class="our-concerts-card-location">
+                                <i class="fas fa-calendar-day"></i>
+                                <span>May 15, 2023, 6:00 PM</span>
+                            </div>
+                            <div class="our-concerts-card-date">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Main Hall, Music St., 24</span>
+                            </div>
+                        </div>
+
+                        <div class="our-concerts-card-costs">
+                            <div class="our-concerts-card-cost">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>Free</span>
+                            </div>
+                            <a href="concertEvent.html" class="button">
+                                <span>Details</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="our-concerts-card">
+                    <div class="our-concerts-card-top">
+                        <img src="/src/assets/concert2.jpg" loading="lazy" alt="our concerts">
+                    </div>
+                    <div class="our-concerts-card-bottom">
+                        <h3>Musical Dialogues</h3>
+                        <p>Chamber ensemble "Harmony"</p>
+                        <div class="our-lessons-card-info">
+                            <div class="our-concerts-card-location">
+                                <i class="fas fa-calendar-day"></i>
+                                <span>May 22, 2023, 7:30 PM</span>
+                            </div>
+                            <div class="our-concerts-card-date">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Small Hall, Music St., 24</span>
+                            </div>
+                        </div>
+
+                        <div class="our-concerts-card-costs">
+                            <div class="our-concerts-card-cost">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>5 AZN</span>
+                            </div>
+                            <a href="concertEvent.html" class="button">
+                                <span>Details</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="our-concerts-card">
+                    <div class="our-concerts-card-top">
+                        <img src="/src/assets/concert3.jpg" loading="lazy" alt="our concerts">
+                    </div>
+                    <div class="our-concerts-card-bottom">
+                        <h3>Children's Choir "Joy"</h3>
+                        <p>Season Finale Concert</p>
+                        <div class="our-lessons-card-info">
+                            <div class="our-concerts-card-location">
+                                <i class="fas fa-calendar-day"></i>
+                                <span>June 1, 2023, 5:00 PM</span>
+                            </div>
+                            <div class="our-concerts-card-date">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Orpheus Concert Hall, Central St., 15</span>
+                            </div>
+                        </div>
+
+                        <div class="our-concerts-card-costs">
+                            <div class="our-concerts-card-cost">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>50 AZN</span>
+                            </div>
+                            <a href="concertEvent.html" class="button">
+                                <span>Details</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="our-concerts-card">
+                    <div class="our-concerts-card-top">
+                        <img src="/src/assets/concert1.jpg" loading="lazy" alt="our concerts">
+                    </div>
+                    <div class="our-concerts-card-bottom">
+                        <h3>Spring Piano Evening</h3>
+                        <p>Students of Leyla Gerayzade</p>
+                        <div class="our-lessons-card-info">
+                            <div class="our-concerts-card-location">
+                                <i class="fas fa-calendar-day"></i>
+                                <span>May 15, 2023, 6:00 PM</span>
+                            </div>
+                            <div class="our-concerts-card-date">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Main Hall, Music St., 24</span>
+                            </div>
+                        </div>
+
+                        <div class="our-concerts-card-costs">
+                            <div class="our-concerts-card-cost">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>Free</span>
+                            </div>
+                            <a href="concertEvent.html" class="button">
+                                <span>Details</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="our-concerts-card">
+                    <div class="our-concerts-card-top">
+                        <img src="/src/assets/concert2.jpg" loading="lazy" alt="our concerts">
+                    </div>
+                    <div class="our-concerts-card-bottom">
+                        <h3>Musical Dialogues</h3>
+                        <p>Chamber ensemble "Harmony"</p>
+                        <div class="our-lessons-card-info">
+                            <div class="our-concerts-card-location">
+                                <i class="fas fa-calendar-day"></i>
+                                <span>May 22, 2023, 7:30 PM</span>
+                            </div>
+                            <div class="our-concerts-card-date">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Small Hall, Music St., 24</span>
+                            </div>
+                        </div>
+
+                        <div class="our-concerts-card-costs">
+                            <div class="our-concerts-card-cost">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>5 AZN</span>
+                            </div>
+                            <a href="concertEvent.html" class="button">
+                                <span>Details</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="our-concerts-card">
+                    <div class="our-concerts-card-top">
+                        <img src="/src/assets/concert3.jpg" loading="lazy" alt="our concerts">
+                    </div>
+                    <div class="our-concerts-card-bottom">
+                        <h3>Children's Choir "Joy"</h3>
+                        <p>Season Finale Concert</p>
+                        <div class="our-lessons-card-info">
+                            <div class="our-concerts-card-location">
+                                <i class="fas fa-calendar-day"></i>
+                                <span>June 1, 2023, 5:00 PM</span>
+                            </div>
+                            <div class="our-concerts-card-date">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Orpheus Concert Hall, Central St., 15</span>
+                            </div>
+                        </div>
+
+                        <div class="our-concerts-card-costs">
+                            <div class="our-concerts-card-cost">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>50 AZN</span>
+                            </div>
+                            <a href="concertEvent.html" class="button">
+                                <span>Details</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="learning">
+        <div class="container">
+            <h2 class="title">Ready to Start Learning?</h2>
+            <p>Book your first lesson today and receive a free 30-minute consultation with your teacher!</p>
+            <a href="" class="button">
+                <span>Book Your First Lesson</span>
+            </a>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grids">
+            <div class="footer-grid">
+                <a href="index.html" class="footer-logo">
+                    <img src="logo.svg" loading="lazy" alt="footer logo">
+                </a>
+                <p>International Music Education Center - Your gateway to professional music education in Baku, Azerbaijan.</p>
+                <div class="footer-social">
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-grid">
+                <h4 class="footer-grid-title">Quick Links</h4>
+                <ul class="footer-grid-lists">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="lessons.html">Lessons</a></li>
+                    <li><a href="teachers.html">Teachers</a></li>
+                    <li><a href="concerts.html">Concerts</a></li>
+                    <li><a href="bands.html">Bands</a></li>
+                    <li><a href="contacts.html">Contacts</a></li>
+                </ul>
+            </div>
+            <div class="footer-grid">
+                <h4 class="footer-grid-title">Popular Classes</h4>
+                <ul class="footer-grid-lists">
+                    <li><a href="#">Piano</a></li>
+                    <li><a href="#">Guitar</a></li>
+                    <li><a href="#">Violin</a></li>
+                    <li><a href="#">Drums</a></li>
+                    <li><a href="#">Singing</a></li>
+                </ul>
+            </div>
+            <div class="footer-grid">
+                <h4 class="footer-grid-title">Contact Info</h4>
+                <ul class="footer-grid-lists">
+                    <li>
+                        <a href="">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Izzat Nabiyev St, Baku, Azerbaijan</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:+994103192021">
+                            <i class="fas fa-phone-alt"></i>
+                            <span >+994 10 319 20 21</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:omeone@example.com">
+                            <i class="fas fa-envelope"></i>
+                            <span>imec-school@gmail.com</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>© 2025 International Music Education Center. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
